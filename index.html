@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula abierta · Visualización de Datos</title>
+<link rel="stylesheet" href="aula.css?v=00d6685ea272">
+</head>
+<body>
+<canvas id="fx-bg" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="layout">
+  <aside id="side" aria-label="Navegación del curso">
+    <a class="brand" href="#/"><span class="logo">VD</span><span>Visualización<br>de Datos<small>Curso abierto</small></span></a>
+    <nav id="nav"></nav>
+    
+  </aside>
+  <div class="content">
+    <header class="topbar">
+      <button id="menu" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <div id="crumb" class="crumb"></div>
+      <a class="user" href="#/perfil" id="user">Ingresar</a>
+      <button id="logout" class="user" hidden>Salir</button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<script src="data.js?v=3fc7ae423ce3"></script>
+<script src="fxbg.js?v=90392f284856"></script>
+<script type="module" src="aula.js?v=aeb7c7ce3fb1"></script>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
